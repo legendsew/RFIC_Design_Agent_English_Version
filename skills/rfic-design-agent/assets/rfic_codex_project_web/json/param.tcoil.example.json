@@ -1,0 +1,20 @@
+{
+    "task": "TCoil",
+    "params": {
+        "frequency": 24,
+        "L_pri": 200,
+        "Q_pri": 15,
+        "k": 0.5,
+        "tcoil_SRF": 40,
+        "terminal_l": 20,
+        "tap_l": 30,
+        "L_max": "",
+        "W_max": "",
+        "tech": "65nm",
+        "layer_thickness": "3.4",
+        "ter_angle": "0",
+        "type": "Symm(Tap Down)",
+        "input_type": "SINGLE_SINGLE",
+        "download_name": "T-Coil_all.zip"
+    }
+}

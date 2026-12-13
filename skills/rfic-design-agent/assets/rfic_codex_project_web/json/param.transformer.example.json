@@ -1,0 +1,20 @@
+{
+    "task": "Transformer",
+    "params": {
+        "frequency": 24,
+        "Q_pri": 15,
+        "L_pri": 200,
+        "Q_sec": 15,
+        "L_sec": 200,
+        "SRF": 40,
+        "k": 0.6,
+        "L_max": "",
+        "W_max": "",
+        "tech": "65nm",
+        "layer_pri_thickness": "3.4",
+        "layer_sec_thickness": "3.4",
+        "Transformer_Type": "Type1",
+        "input_type": "DIFF_DIFF",
+        "download_name": "Transformer_all.zip"
+    }
+}

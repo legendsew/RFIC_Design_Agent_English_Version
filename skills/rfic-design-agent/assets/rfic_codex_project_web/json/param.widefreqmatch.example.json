@@ -1,0 +1,20 @@
+{
+    "task": "WideFreqMatch",
+    "params": {
+        "input_Zfreq": [
+            {"freq(GHz)": 12, "ZL_real": 14, "ZL_imag": -58, "Zopt_real": 50, "Zopt_imag": 0},
+            {"freq(GHz)": 13, "ZL_real": 15, "ZL_imag": -59, "Zopt_real": 50, "Zopt_imag": 0},
+            {"freq(GHz)": 14, "ZL_real": 16, "ZL_imag": -58, "Zopt_real": 50, "Zopt_imag": 0}
+        ],
+        "S11": -10,
+        "IL": 2,
+        "IL_fluc": 2,
+        "L_max": "",
+        "W_max": "",
+        "tech": "65nm",
+        "layer_p_thickness": "3.4",
+        "layer_s_thickness": "3.4",
+        "input_type": "DIFF_DIFF",
+        "download_name": "Transformer_1.zip"
+    }
+}

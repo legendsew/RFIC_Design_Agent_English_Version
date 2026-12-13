@@ -1,0 +1,16 @@
+{
+    "task": "Inductor",
+    "params": {
+        "frequency": 24,
+        "Q": 15,
+        "L": 200,
+        "inductor_SRF": 40,
+        "L_max": "",
+        "W_max": "",
+        "tech": "65nm",
+        "layer_thickness": "3.4",
+        "Inductor_Type": "Symmetric",
+        "input_type": "DIFF",
+        "download_name": "inductor_all.zip"
+    }
+}
